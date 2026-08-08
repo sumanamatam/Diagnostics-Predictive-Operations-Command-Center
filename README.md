@@ -1,0 +1,2 @@
+# Diagnostics-Predictive-Operations-Command-Center
+A diagnostic laboratory receives samples — blood, urine, swabs, scans — and has to return results within a promised time. Hundreds are moving through the lab at any moment, each at a different stage.  The problem this project solves: managers usually only find out something has gone wrong after reports are already late. By then the damage is done. 
